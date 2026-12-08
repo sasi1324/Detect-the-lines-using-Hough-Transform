@@ -61,8 +61,8 @@ Step 10: Lane Detection Logic
 ---
 ##  Developed By
 
-## Name: Tamil Pavalan M    
-## Reg. No: 212223110058
+## Name: Sasinthara S   
+## Reg. No: 212223110045
 
 ## Program
 ```
@@ -112,19 +112,19 @@ plt.axis('off')
 
 * Original image
 
-<img width="632" height="392" alt="image" src="https://github.com/user-attachments/assets/e4a7e659-9501-4b06-aaf2-37aa99a33ff7" />
+<img width="516" height="319" alt="download" src="https://github.com/user-attachments/assets/a87f35b0-835d-4a29-8786-53291fe9c312" />
 
 * Grayscale image
 
-<img width="642" height="397" alt="image" src="https://github.com/user-attachments/assets/18e7a7ee-ed29-4f26-8152-65b23c572d70" />
+<img width="516" height="320" alt="download" src="https://github.com/user-attachments/assets/266d08f0-25fa-4338-869c-eb989c47e155" />
 
 * Canny Edge Detector image
 
-<img width="637" height="387" alt="image" src="https://github.com/user-attachments/assets/072e41aa-7b05-486f-9879-aacdf598a198" />
+<img width="516" height="320" alt="download" src="https://github.com/user-attachments/assets/cb4eb94a-72ea-4bd1-b7e5-96c91e077598" />
 
 * Result of Hough Transform
 
-<img width="636" height="391" alt="image" src="https://github.com/user-attachments/assets/f167c3f2-2720-46cf-a6a6-5ab710393981" />
+<img width="516" height="320" alt="download" src="https://github.com/user-attachments/assets/35837392-17a4-4106-be70-2d7087a0766c" />
 
 ---
 
